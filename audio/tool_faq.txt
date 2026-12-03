@@ -10,7 +10,7 @@ Sensitivity moves one input at a time across its supported range and ranks the i
 
 Evidence and Sources is the audit. For dementia, the paper-versus-federal chart holds at most one comparison, for the Puerto Rico paper. Every other row says not computed, with the reason. The federal cards on that tab are context only, and federal data never supply a simulator's numbers.
 
-Export lets you download one bundle with the documentation, an Excel workbook, figures, the specification, the model as Python code, and a prototype FHIR file. The Excel workbook holds saved values and does not recalculate.
+Export lets you download one bundle with the documentation, an Excel workbook, figures, the specification, the model as Python code, which has not been execution tested, and an FHIR file. The FHIR file passes the official HL7 validator, and it uses SNOMED CT and LOINC codes where they fit. The Excel workbook holds saved values and does not recalculate.
 
 The page also explains how each simulator was made and what it cost. Model fees were about forty-two cents for the Puerto Rico paper and about fifty-four cents each for the Qatar and German papers. A script checked that every extracted number and quoted sentence occurs in the paper. That check shows only that the figure appears in the text, not that its label is right, so a person read the findings and corrected or removed mislabeled items.
 
