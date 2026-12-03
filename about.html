@@ -92,6 +92,15 @@ footer{margin-top:40px;font-size:13px;color:var(--mute);border-top:1px solid var
 <h2>Worked examples</h2>
 <p>Three draft simulators, each built from one open-access (CC BY 4.0) dementia paper, are in the <a href="index.html">simulator library</a>. Each shows the model's findings next to the checker's result. They are drafts: a person has not yet reviewed every label, and the burden categories were assigned by the tool but not yet reviewed by a person.</p>
 
+<h2>Data standards</h2>
+<p>Each simulator's download includes its inputs and results as an HL7 FHIR R4 file, with the source paper and a record of how each value was produced. On 2026-12-02 the files of all three simulators passed the official HL7 FHIR validator (version 7.0.8) with 0 errors, with terminology checking on.</p>
+<ul>
+<li><strong>SNOMED CT</strong> describes each paper's study population: Caregiver (133932002), caring for a person with Dementia (52448006). The population is a description of the paper's sample; no patient records are involved.</li>
+<li><strong>LOINC</strong> 48545-8 marks scores from the 15-item Geriatric Depression Scale.</li>
+<li>The Zarit Burden Interview and the Neuropsychiatric Inventory Questionnaire (NPI-Q) have no LOINC codes, so their values carry DBbun's own codes.</li>
+</ul>
+<p class="n">The file has not been tested with a health-record system and does not claim US Core conformance. Details: <a href="docs.html#interop">supporting documents</a> and <a href="FHIR_VALIDATION.md">the validation record</a>.</p>
+
 <h2>How it is being tested</h2>
 <ul>
 <li>A pilot on two or three open-access dementia papers. A person codes each paper by hand using the written codebook before looking at any tool output.</li>
@@ -101,7 +110,7 @@ footer{margin-top:40px;font-size:13px;color:var(--mute);border-top:1px solid var
 </ul>
 
 <h2>AI use</h2>
-<p>Software and page text were written with Claude (Anthropic): Claude Sonnet 5.5 (model ID claude-sonnet-5-5). The extraction step in the prototype calls claude-sonnet-5. The draft codebook was reviewed with four language models, treated as opinions and not as evidence. A person made all design decisions and reviews the output.</p>
+<p>Software and page text were written with Claude (Anthropic): Claude Sonnet 5.5 (model ID claude-sonnet-5-5) and Claude Opus 5.5 (model ID claude-opus-5-5), which also added the FHIR codes and ran the validation. The extraction step in the prototype calls claude-sonnet-5. The draft codebook was reviewed with four language models, treated as opinions and not as evidence. A person made all design decisions and reviews the output.</p>
 
 <footer>
 &copy; DBbun LLC, Cambridge, MA &middot; <a href="https://dbbun.com">dbbun.com</a> &middot; Public federal data sources: CDC NCHS, CDC BRFSS, AHRQ MEPS. This page has no tracking and runs no model; it is a static description.
