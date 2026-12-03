@@ -14,7 +14,7 @@ Export lets you download one bundle with the documentation, an Excel workbook, f
 
 The page also explains how each simulator was made and what it cost. Model fees were about forty-two cents for the Puerto Rico paper and about fifty-four cents each for the Qatar and German papers. A script checked that every extracted number and quoted sentence occurs in the paper. That check shows only that the figure appears in the text, not that its label is right, so a person read the findings and corrected or removed mislabeled items.
 
-The page names every AI model used. Claude Sonnet 5.5 wrote the code and pages. Claude Opus 5.5 made later edits, added the FHIR codes and ran the HL7 validator, which is standard software with no AI. The extraction step calls Claude Sonnet 5. This voice is Kokoro, and the recording was checked against its script with faster-whisper, an open-source speech recognition model. Both run locally. A person made the design decisions and reviewed the corrections.
+The page names every AI model used. Claude Sonnet 5.5 wrote the code and pages. Claude Opus 5.5 made later edits, added the FHIR codes and ran the HL7 validator, which is standard software with no AI. Coding was done in Claude Code and OpenAI Codex. Model versions change over time. The extraction step calls Claude Sonnet 5. This voice is Kokoro, and the recording was checked against its script with faster-whisper, an open-source speech recognition model. Both run locally. A person made the design decisions and reviewed the corrections.
 
 The burden categories group results. They do not split a burden into shares that add up, so do not add numbers across categories.
 
