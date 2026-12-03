@@ -89,6 +89,7 @@ footer{margin-top:40px;font-size:13px;color:var(--mute);border-top:1px solid var
 <h2 id="ai">AI use and independence</h2>
 <ul>
 <li>Code and page text were written with Claude Sonnet 5.5 (model ID claude-sonnet-5-5).</li>
+<li>Coding was done in Claude Code (Anthropic) and OpenAI Codex, including GPT-5 Codex. Model versions change over time, and each simulator records the model ID that built it.</li>
 <li>Edits from 2026-11-21 on (for example, the burden-category wording) were made with Claude Opus 5.5 (model ID claude-opus-5-5). On 2026-12-02 Claude Opus 5.5 also added the SNOMED CT and LOINC codes to the FHIR export and ran the official HL7 FHIR validator; each code was looked up on the HL7 terminology server (tx.fhir.org), and the validator itself is standard software with no AI.</li>
 <li>The extraction step in the prototype called claude-sonnet-5, up to four times per paper.</li>
 <li>The audio overviews use Kokoro-82M, an open-source text-to-speech model, run locally. The scripts were written with Claude and checked by a person against the pages. The re-recorded FAQ overview was also checked by transcribing it back to text with faster-whisper (medium.en), an open-source speech recognition model, run locally.</li>
