@@ -10,4 +10,6 @@ What you can change. The six inputs are the mean score, the moderate-to-severe r
 
 What it cannot tell you. It is a burden-score study, not a cost study. The paper reports no dollar costs, income loss, diagnostic delay or access-barrier data. It comes from one program in one country and should not be generalized nationally or pooled with other countries' studies. The paper also contains an inconsistency in its own caregiving-duration figures, five point six years in the text and two point six in a table, which it does not resolve.
 
+About AI use. Claude Sonnet 5 read the paper and proposed the findings and this what-if model, and the results are calculated by ordinary code. Claude Sonnet 5.5 and Claude Opus 5.5 wrote and edited the software. Claude Opus 5.5 also added the FHIR codes and ran the HL7 validator, which is standard software with no AI. This recording was checked against its script with faster-whisper, an open-source speech recognition model. Kokoro and faster-whisper both run locally. A person made the design decisions and reviewed the corrections.
+
 Draft status. A script confirmed the numbers and quotes occur in the paper, and a person read the findings against it. The burden categories were assigned by the tool but not yet reviewed by a person, and the codebook behind them is frozen for a pilot but not validated.

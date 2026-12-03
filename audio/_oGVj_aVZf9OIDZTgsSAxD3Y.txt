@@ -10,4 +10,6 @@ There are three ready-made scenarios. One sets weekly hours to sixty-seven and a
 
 What it cannot tell you. The paper reports no dollar costs, no income loss and no insurance or access-barrier data, so none appear here. The results are transformations of the paper's own numbers. They are not a cost estimate and not a causal effect, and they should not be generalized beyond this sample.
 
+About AI use. Claude Sonnet 5 read the paper and proposed the findings and this what-if model, and the results are calculated by ordinary code. Claude Sonnet 5.5 and Claude Opus 5.5 wrote and edited the software. Claude Opus 5.5 also added the FHIR codes and ran the HL7 validator, which is standard software with no AI. This recording was checked against its script with faster-whisper, an open-source speech recognition model. Kokoro and faster-whisper both run locally. A person made the design decisions and reviewed the corrections.
+
 Draft status. A script confirmed that the numbers and quotes occur in the paper. A person read the findings against the paper. The burden categories were assigned by the tool but not yet reviewed by a person, and the codebook behind them is frozen for a pilot but not validated.

@@ -10,4 +10,6 @@ What you can change. The eight inputs are the five task-burden percentages, the 
 
 What it cannot tell you. The paper reports no costs, no caregiving hours, no income loss and no federal data. It cannot support cost-effectiveness or budget conclusions.
 
+About AI use. Claude Sonnet 5 read the paper and proposed the findings and this what-if model, and the results are calculated by ordinary code. Claude Sonnet 5.5 and Claude Opus 5.5 wrote and edited the software. Claude Opus 5.5 also added the FHIR codes and ran the HL7 validator, which is standard software with no AI. This recording was checked against its script with faster-whisper, an open-source speech recognition model. Kokoro and faster-whisper both run locally. A person made the design decisions and reviewed the corrections.
+
 Draft status. A script confirmed the numbers and quotes occur in the paper. A person read the findings against the paper, and some mislabeled items were corrected or removed. The burden categories were assigned by the tool but not yet reviewed by a person, and the codebook behind them is frozen for a pilot but not validated.
