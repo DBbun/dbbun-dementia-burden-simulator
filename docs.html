@@ -69,7 +69,7 @@ footer{margin-top:40px;font-size:13px;color:var(--mute);border-top:1px solid var
 <h2 id="interop">Interoperability status</h2>
 <p>Each simulator's downloadable bundle contains a specification (Spec.json), a nine-sheet Excel workbook (saved values, no recalculation), figures and CSV files, a documentation PDF, and a prototype FHIR file with its definitions.</p>
 <ul>
-<li><strong>FHIR:</strong> the file is a prototype of the inputs and results with their provenance. This project has not validated it against a FHIR validator or tested it with any health-record system.</li>
+<li><strong>FHIR:</strong> the file holds the inputs and results with their provenance as FHIR R4 resources. On December 2, 2026 the files of all three simulators passed the official HL7 FHIR validator (version 7.0.8, FHIR R4) with 0 errors, with terminology checking on. The study population is described with SNOMED CT codes (Caregiver 133932002; Dementia 52448006), and scores from the 15-item Geriatric Depression Scale carry LOINC 48545-8. The Zarit Burden Interview and the NPI-Q have no LOINC codes, so those values use DBbun's own codes. Details are in FHIR_VALIDATION.md. The file has not been tested with any health-record system and is not a US Core implementation.</li>
 <li><strong>Python:</strong> each bundle includes a model written as code by the AI model. It is marked "not execution tested" and has not been compared with the page's results.</li>
 <li><strong>No API:</strong> this public site is static. It has no server, collects no data and runs no model in your browser.</li>
 </ul>
